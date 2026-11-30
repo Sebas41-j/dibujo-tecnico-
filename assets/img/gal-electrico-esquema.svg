@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Esquema eléctrico trifásico de arranque estrella-triángulo bajo norma IEC 60617">
+  <defs>
+    <pattern id="elecGrid" width="25" height="25" patternUnits="userSpaceOnUse">
+      <path d="M 25 0 L 0 0 0 25" fill="none" stroke="rgba(141,169,196,0.12)" stroke-width="0.8"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="600" fill="#0B2545"/>
+  <rect x="16" y="16" width="768" height="568" fill="url(#elecGrid)" stroke="#8DA9C4" stroke-width="2"/>
+  <rect x="26" y="26" width="748" height="548" fill="none" stroke="rgba(141,169,196,0.45)" stroke-width="1"/>
+
+  <!-- Barras de alimentación trifásica -->
+  <line x1="80" y1="75" x2="720" y2="75" stroke="#EE6C4D" stroke-width="3"/>
+  <line x1="80" y1="100" x2="720" y2="100" stroke="#FFB703" stroke-width="3"/>
+  <line x1="80" y1="125" x2="720" y2="125" stroke="#8DA9C4" stroke-width="3"/>
+  <line x1="80" y1="150" x2="720" y2="150" stroke="#4EA8DE" stroke-width="2" stroke-dasharray="10 5"/>
+  <text x="52" y="80" fill="#EE6C4D" font-family="monospace" font-size="15" font-weight="bold">L1</text>
+  <text x="52" y="105" fill="#FFB703" font-family="monospace" font-size="15" font-weight="bold">L2</text>
+  <text x="52" y="130" fill="#8DA9C4" font-family="monospace" font-size="15" font-weight="bold">L3</text>
+  <text x="52" y="155" fill="#4EA8DE" font-family="monospace" font-size="15" font-weight="bold">PE</text>
+
+  <!-- Etapa de potencia -->
+  <circle cx="180" cy="75" r="4.5" fill="#EE6C4D"/>
+  <circle cx="240" cy="100" r="4.5" fill="#FFB703"/>
+  <circle cx="300" cy="125" r="4.5" fill="#8DA9C4"/>
+
+  <line x1="180" y1="75" x2="180" y2="195" stroke="#EEF4F8" stroke-width="2.2"/>
+  <line x1="240" y1="100" x2="240" y2="195" stroke="#EEF4F8" stroke-width="2.2"/>
+  <line x1="300" y1="125" x2="300" y2="195" stroke="#EEF4F8" stroke-width="2.2"/>
+
+  <!-- Disyuntor Q1 -->
+  <rect x="155" y="195" width="170" height="46" fill="#134074" stroke="#FFB703" stroke-width="2"/>
+  <line x1="180" y1="205" x2="168" y2="232" stroke="#EEF4F8" stroke-width="2.5"/>
+  <line x1="240" y1="205" x2="228" y2="232" stroke="#EEF4F8" stroke-width="2.5"/>
+  <line x1="300" y1="205" x2="288" y2="232" stroke="#EEF4F8" stroke-width="2.5"/>
+  <line x1="174" y1="218" x2="294" y2="218" stroke="#FFB703" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <text x="142" y="222" fill="#FFB703" font-family="monospace" font-size="14" text-anchor="end">Q1</text>
+
+  <!-- Continuación hacia contactor KM1 -->
+  <line x1="180" y1="241" x2="180" y2="285" stroke="#EEF4F8" stroke-width="2.2"/>
+  <line x1="240" y1="241" x2="240" y2="285" stroke="#EEF4F8" stroke-width="2.2"/>
+  <line x1="300" y1="241" x2="300" y2="285" stroke="#EEF4F8" stroke-width="2.2"/>
+
+  <rect x="155" y="285" width="170" height="46" fill="#134074" stroke="#EEF4F8" stroke-width="2"/>
+  <text x="240" y="313" fill="#EEF4F8" font-family="monospace" font-size="15" font-weight="bold" text-anchor="middle">KM1 // F1</text>
+
+  <!-- Líneas hacia motor -->
+  <line x1="180" y1="331" x2="180" y2="410" stroke="#EEF4F8" stroke-width="2.2"/>
+  <line x1="240" y1="331" x2="240" y2="410" stroke="#EEF4F8" stroke-width="2.2"/>
+  <line x1="300" y1="331" x2="300" y2="410" stroke="#EEF4F8" stroke-width="2.2"/>
+
+  <!-- Motor M 3~ -->
+  <circle cx="240" cy="450" r="46" fill="#0B2545" stroke="#EEF4F8" stroke-width="3"/>
+  <circle cx="240" cy="450" r="38" fill="none" stroke="#8DA9C4" stroke-width="1" stroke-dasharray="5 3"/>
+  <text x="240" y="456" fill="#EEF4F8" font-family="monospace" font-size="22" font-weight="bold" text-anchor="middle">M 3~</text>
+  <line x1="286" y1="450" x2="345" y2="450" stroke="#4EA8DE" stroke-width="2" stroke-dasharray="6 4"/>
+  <line x1="345" y1="150" x2="345" y2="450" stroke="#4EA8DE" stroke-width="2" stroke-dasharray="6 4"/>
+
+  <!-- Etapa de Mando / Control (Derecha) -->
+  <line x1="455" y1="75" x2="455" y2="510" stroke="#EE6C4D" stroke-width="2"/>
+  <line x1="655" y1="125" x2="655" y2="510" stroke="#8DA9C4" stroke-width="2"/>
+  <text x="555" y="168" fill="#FFB703" font-family="monospace" font-size="14" text-anchor="middle">CIRCUITO DE MANDO 24V</text>
+
+  <!-- Pulsador S0 (NC) y S1 (NA) -->
+  <line x1="455" y1="210" x2="505" y2="210" stroke="#EEF4F8" stroke-width="2"/>
+  <line x1="505" y1="210" x2="535" y2="198" stroke="#FFB703" stroke-width="2.5"/>
+  <line x1="535" y1="210" x2="585" y2="210" stroke="#EEF4F8" stroke-width="2"/>
+  <text x="520" y="188" fill="#FFB703" font-family="monospace" font-size="13" text-anchor="middle">S0 / S1</text>
+
+  <!-- Bobina KM1 -->
+  <line x1="585" y1="210" x2="585" y2="265" stroke="#EEF4F8" stroke-width="2"/>
+  <rect x="555" y="265" width="60" height="36" fill="#134074" stroke="#EEF4F8" stroke-width="2"/>
+  <text x="585" y="288" fill="#EEF4F8" font-family="monospace" font-size="14" font-weight="bold" text-anchor="middle">KM1</text>
+  <line x1="585" y1="301" x2="585" y2="360" stroke="#EEF4F8" stroke-width="2"/>
+  <line x1="585" y1="360" x2="655" y2="360" stroke="#EEF4F8" stroke-width="2"/>
+
+  <!-- Temporizador KT1 -->
+  <line x1="455" y1="420" x2="545" y2="420" stroke="#EEF4F8" stroke-width="2"/>
+  <rect x="545" y="400" width="72" height="40" fill="#134074" stroke="#FFB703" stroke-width="2"/>
+  <line x1="560" y1="400" x2="560" y2="440" stroke="#FFB703" stroke-width="1.5"/>
+  <text x="589" y="425" fill="#FFB703" font-family="monospace" font-size="13" text-anchor="middle">KT1</text>
+  <line x1="617" y1="420" x2="655" y2="420" stroke="#EEF4F8" stroke-width="2"/>
+
+  <!-- Cajetín -->
+  <rect x="440" y="516" width="334" height="58" fill="#134074" stroke="#8DA9C4" stroke-width="1.5"/>
+  <text x="454" y="538" fill="#EEF4F8" font-family="monospace" font-size="13" font-weight="bold">ESQUEMA POTENCIA Y MANDO // IEC 60617</text>
+  <text x="454" y="560" fill="#FFB703" font-family="monospace" font-size="12">400V AC / 50Hz // ESCALA: S/E // ELC-MOT-09</text>
+</svg>

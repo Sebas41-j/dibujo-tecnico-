@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" role="img" aria-label="Diagrama normalizado de formatos de papel Serie A (A0 a A4) según norma ISO 216 y ISO 5457">
+  <rect width="800" height="480" fill="#0B2545"/>
+  <rect x="24" y="24" width="752" height="432" fill="rgba(19,64,116,0.35)" stroke="#8DA9C4" stroke-width="2"/>
+
+  <!-- División A0 -> A1 -> A2 -> A3 -> A4 -->
+  <line x1="400" y1="24" x2="400" y2="456" stroke="#EEF4F8" stroke-width="2"/>
+  <line x1="400" y1="240" x2="776" y2="240" stroke="#EEF4F8" stroke-width="2"/>
+  <line x1="588" y1="240" x2="588" y2="456" stroke="#EEF4F8" stroke-width="2"/>
+  <line x1="588" y1="348" x2="776" y2="348" stroke="#FFB703" stroke-width="2"/>
+  <line x1="682" y1="348" x2="682" y2="456" stroke="#EE6C4D" stroke-width="2"/>
+
+  <!-- Etiquetas de formato -->
+  <text x="212" y="232" fill="#EEF4F8" font-family="monospace" font-size="34" font-weight="bold" text-anchor="middle">A1</text>
+  <text x="212" y="264" fill="#8DA9C4" font-family="monospace" font-size="15" text-anchor="middle">594 × 841 mm</text>
+
+  <text x="588" y="130" fill="#EEF4F8" font-family="monospace" font-size="28" font-weight="bold" text-anchor="middle">A2</text>
+  <text x="588" y="158" fill="#8DA9C4" font-family="monospace" font-size="14" text-anchor="middle">420 × 594 mm</text>
+
+  <text x="494" y="346" fill="#EEF4F8" font-family="monospace" font-size="24" font-weight="bold" text-anchor="middle">A3</text>
+  <text x="494" y="372" fill="#8DA9C4" font-family="monospace" font-size="13" text-anchor="middle">297 × 420 mm</text>
+
+  <text x="682" y="294" fill="#FFB703" font-family="monospace" font-size="20" font-weight="bold" text-anchor="middle">A4</text>
+  <text x="682" y="318" fill="#EEF4F8" font-family="monospace" font-size="12" text-anchor="middle">210 × 297 mm</text>
+
+  <text x="635" y="405" fill="#EE6C4D" font-family="monospace" font-size="16" font-weight="bold" text-anchor="middle">A5</text>
+  <text x="729" y="405" fill="#8DA9C4" font-family="monospace" font-size="13" text-anchor="middle">A6</text>
+
+  <text x="400" y="472" fill="#FFB703" font-family="monospace" font-size="12" text-anchor="middle">LÁMINA BASE A0 (841 × 1189 mm = 1 m²) // PROPORCIÓN √2 // NORMA ISO 216</text>
+</svg>

@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Por qué es fundamental el Dibujo Técnico: Normalización ISO/DIN, Precisión geométrica, Comunicación universal y calculadora de escalas.">
+  <title>Fundamentos y Normas // TRAZO.ISO — Dibujo Técnico</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Roboto+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Saltar al contenido principal</a>
+
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand" aria-label="TRAZO.ISO Dibujo Técnico - Inicio">
+        <svg class="brand-logo" viewBox="0 0 44 44" width="40" height="40" aria-hidden="true">
+          <rect x="2" y="2" width="40" height="40" rx="4" fill="#0B2545" stroke="#8DA9C4" stroke-width="1.5"/>
+          <path d="M9 34 L34 34 L34 9 Z" fill="none" stroke="#8DA9C4" stroke-width="1.6" stroke-linejoin="round"/>
+          <path d="M22 8 L12 31 M22 8 L32 31" fill="none" stroke="#EEF4F8" stroke-width="1.8" stroke-linecap="round"/>
+          <circle cx="22" cy="8" r="2.6" fill="#FFB703"/>
+          <path d="M14.5 23 A 10 10 0 0 0 29.5 23" fill="none" stroke="#EE6C4D" stroke-width="1.5" stroke-dasharray="2.5 2"/>
+        </svg>
+        <div class="brand-text">
+          <span class="brand-name">TRAZO<span class="accent-dot">.</span>ISO</span>
+          <span class="brand-sub font-mono">PORTAL DE DIBUJO TÉCNICO</span>
+        </div>
+      </a>
+
+      <nav class="main-nav" id="main-nav" aria-label="Navegación principal">
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link is-active">Inicio</a></li>
+          <li><a href="historia.html" class="nav-link">Historia</a></li>
+          <li><a href="galeria.html" class="nav-link">Galería</a></li>
+          <li><a href="aplicaciones.html" class="nav-link">Aplicaciones</a></li>
+          <li><a href="guias.html" class="nav-link">Guías</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a href="galeria.html" class="btn btn-primary btn-sm">
+          <span>Explorar Galería</span>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M5 12h14M13 5l7 7-7 7"/>
+          </svg>
+        </a>
+        <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="mobile-drawer">
+          <span class="menu-bar"></span>
+          <span class="menu-bar"></span>
+          <span class="menu-bar"></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-drawer" id="mobile-drawer" hidden>
+      <nav aria-label="Navegación móvil">
+        <ul class="mobile-nav-list">
+          <li><a href="index.html" class="mobile-nav-link">01. Inicio</a></li>
+          <li><a href="herramientas.html" class="mobile-nav-link">01A. Herramientas Principales</a></li>
+          <li><a href="fundamentos.html" class="mobile-nav-link">01B. Fundamentos y Normas</a></li>
+          <li><a href="historia.html" class="mobile-nav-link">02. Historia</a></li>
+          <li><a href="galeria.html" class="mobile-nav-link">03. Galería de Planos</a></li>
+          <li><a href="aplicaciones.html" class="mobile-nav-link">04. Aplicaciones</a></li>
+          <li><a href="guias.html" class="mobile-nav-link">05. Guías Paso a Paso</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="page-banner blueprint-bg">
+      <div class="container">
+        <nav class="breadcrumb font-mono" aria-label="Ruta de navegación">
+          <a href="index.html">Inicio</a>
+          <span aria-hidden="true">/</span>
+          <span>Fundamentos y Normalización</span>
+        </nav>
+        <h1 class="page-title">¿Por qué es fundamental el Dibujo Técnico?</h1>
+        <p class="page-subtitle">
+          Los tres pilares que convierten el trazo gráfico en un contrato técnico de ingeniería: Normalización internacional, Precisión geométrica y Comunicación universal.
+        </p>
+        <div class="subpage-pills font-mono">
+          <a href="herramientas.html" class="subpill">Herramientas</a>
+          <a href="fundamentos.html" class="subpill is-active">Fundamentos y Normas</a>
+          <a href="galeria.html" class="subpill">Ver Planos Reales</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-light">
+      <div class="container">
+        <div class="pillars-grid">
+          <article class="pillar-card">
+            <div class="pillar-header">
+              <span class="pillar-index font-mono">PILAR 01</span>
+              <span class="pillar-tag font-mono">ISO / DIN / ANSI</span>
+            </div>
+            <h2 class="pillar-title">Normalización</h2>
+            <p class="pillar-desc">
+              Conjunto de especificaciones consensuadas que regulan formatos de lámina (Serie A), márgenes, cajetines (ISO 5457), alfabeto de líneas (ISO 128), rotulación y simbología eléctrica o de soldadura. Sin normalización, cada taller interpretaría los planos de manera distinta.
+            </p>
+          </article>
+
+          <article class="pillar-card">
+            <div class="pillar-header">
+              <span class="pillar-index font-mono">PILAR 02</span>
+              <span class="pillar-tag font-mono">TOLERANCIAS Y AJUSTES</span>
+            </div>
+            <h2 class="pillar-title">Precisión Geométrica</h2>
+            <p class="pillar-desc">
+              Asegura que una pieza diseñada en un país ensamble con exactitud en otro. Define cotas nominales, tolerancias dimensionales, ajustes eje-agujero (ISO 286) y tolerancias geométricas de perpendicularidad, concentricidad y planitud (GD&amp;T).
+            </p>
+          </article>
+
+          <article class="pillar-card">
+            <div class="pillar-header">
+              <span class="pillar-index font-mono">PILAR 03</span>
+              <span class="pillar-tag font-mono">LENGUAJE UNIVERSAL</span>
+            </div>
+            <h2 class="pillar-title">Comunicación Universal</h2>
+            <p class="pillar-desc">
+              Permite que arquitectos, ingenieros, maquinistas y contratistas comprendan exactamente la misma geometría, los materiales, los tratamientos térmicos y los acabados superficiales con independencia de su idioma nativo.
+            </p>
+          </article>
+        </div>
+
+        <figure class="media-showcase" style="margin-top: 2.5rem;">
+          <img src="assets/img/fundamentos-normalizacion.svg" alt="Diagrama proporcional de formatos de papel Serie A (A0 a A6) bajo norma ISO 216" class="showcase-img">
+          <figcaption class="showcase-caption font-mono">
+            FIG. 02 // SERIE A NORMALIZADA (ISO 216): CADA FORMATO RESULTA DE DIVIDIR POR LA MITAD EL ANTERIOR MANTENIENDO PROPORCIÓN √2
+          </figcaption>
+        </figure>
+
+        <!-- Calculadora interactiva de escalas -->
+        <section class="scale-calc-box" aria-labelledby="calc-heading">
+          <div>
+            <span class="section-eyebrow font-mono">HERRAMIENTA INTERACTIVA // ISO 5455</span>
+            <h2 id="calc-heading" class="section-title">Calculadora de Escalas Normalizadas</h2>
+            <p class="section-lead">Introduce una medida real en milímetros y selecciona la escala del plano para conocer la longitud exacta a trazar.</p>
+          </div>
+          <div class="scale-calc-controls">
+            <label class="calc-field">
+              <span class="font-mono">MEDIDA REAL (MM)</span>
+              <input type="number" id="calc-real-mm" value="2500" min="1" step="1">
+            </label>
+            <label class="calc-field">
+              <span class="font-mono">ESCALA DEL PLANO</span>
+              <select id="calc-scale">
+                <option value="5">5:1 (Ampliación)</option>
+                <option value="2">2:1 (Ampliación)</option>
+                <option value="1">1:1 (Natural)</option>
+                <option value="0.5">1:2 (Reducción)</option>
+                <option value="0.2">1:5 (Reducción)</option>
+                <option value="0.1">1:10 (Reducción)</option>
+                <option value="0.05">1:20 (Reducción)</option>
+                <option value="0.02" selected>1:50 (Arquitectura)</option>
+                <option value="0.01">1:100 (Conjuntos)</option>
+              </select>
+            </label>
+            <div class="calc-result">
+              <span class="font-mono">MEDIDA EN EL PLANO</span>
+              <strong class="font-mono" id="calc-output">50.00 mm (5.00 cm)</strong>
+            </div>
+          </div>
+        </section>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand-col">
+        <a href="index.html" class="brand brand-footer">
+          <svg class="brand-logo" viewBox="0 0 44 44" width="36" height="36" aria-hidden="true">
+            <rect x="2" y="2" width="40" height="40" rx="4" fill="#0B2545" stroke="#8DA9C4" stroke-width="1.5"/>
+            <path d="M9 34 L34 34 L34 9 Z" fill="none" stroke="#8DA9C4" stroke-width="1.6" stroke-linejoin="round"/>
+            <path d="M22 8 L12 31 M22 8 L32 31" fill="none" stroke="#EEF4F8" stroke-width="1.8" stroke-linecap="round"/>
+            <circle cx="22" cy="8" r="2.6" fill="#FFB703"/>
+          </svg>
+          <div class="brand-text">
+            <span class="brand-name">TRAZO<span class="accent-dot">.</span>ISO</span>
+            <span class="brand-sub font-mono">DOCUMENTACIÓN TÉCNICA EDUCATIVA</span>
+          </div>
+        </a>
+        <p class="footer-summary">Recurso académico de dibujo técnico, normalización internacional y guías prácticas por especialidad.</p>
+      </div>
+      <div class="footer-col">
+        <h3 class="footer-heading font-mono">PÁGINAS DEL SITIO</h3>
+        <ul class="footer-links">
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="herramientas.html">Herramientas Principales</a></li>
+          <li><a href="fundamentos.html">Fundamentos y Normas</a></li>
+          <li><a href="historia.html">Historia</a></li>
+          <li><a href="galeria.html">Galería</a></li>
+          <li><a href="aplicaciones.html">Aplicaciones</a></li>
+          <li><a href="guias.html">Guías</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3 class="footer-heading font-mono">NORMAS DE REFERENCIA</h3>
+        <ul class="footer-links font-mono">
+          <li>ISO 128 — Representación</li>
+          <li>ISO 5457 — Formatos</li>
+          <li>ISO 129 — Acotación</li>
+          <li>IEC 60617 — Eléctrica</li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3 class="footer-heading font-mono">CONTACTO</h3>
+        <ul class="footer-links">
+          <li><a href="mailto:contacto@trazo-iso.edu">contacto@trazo-iso.edu</a></li>
+          <li><a href="galeria.html">Galería de Planos</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner font-mono">
+        <p>© 2026 TRAZO.ISO — Portal Educativo de Dibujo Técnico.</p>
+        <p>SECCIÓN: FUNDAMENTOS Y NORMAS</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
